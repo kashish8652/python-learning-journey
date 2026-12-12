@@ -1,0 +1,10 @@
+
+name = "Kashish"
+age = 19
+percentage = 88.86
+is_student = True
+
+print(type(name))
+print(type(age))
+print(type(percentage))
+print(type(is_student))
