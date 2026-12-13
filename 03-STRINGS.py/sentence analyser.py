@@ -1,0 +1,5 @@
+sentence = input("enter a sentence: ")
+print("count of a in the sentence is:", sentence.count("a"))
+print("uppercase:",sentence.upper())
+print("lowercase:",sentence.lower())
+print("modified sentence:",sentence.replace(" ","-"))
