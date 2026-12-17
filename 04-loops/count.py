@@ -1,0 +1,5 @@
+number= int(input("Enter a number: "))
+countstr = str(number)
+print(countstr)
+count = len(countstr)
+print(len(countstr))
